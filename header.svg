@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Yun Bunna — Web Developer and IT Engineering Student">
+  <defs>
+    <linearGradient id="name" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="0.55" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowK" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="340" rx="18"/></clipPath>
+    <clipPath id="r0"><rect x="80" y="200" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="14.4s" repeatCount="indefinite" keyTimes="0.0000;0.0049;0.0097;0.0146;0.0194;0.0243;0.0292;0.0340;0.0389;0.0438;0.0486;0.0535;0.0583;0.0632;0.2104;0.2128;0.2153;0.2177;0.2201;0.2226;0.2250;0.2274;0.2299;0.2323;0.2347;0.2372;0.2396;1.0000" values="0.0;18.0;36.0;54.0;72.0;90.0;108.0;126.0;144.0;162.0;180.0;198.0;216.0;234.0;216.0;198.0;180.0;162.0;144.0;126.0;108.0;90.0;72.0;54.0;36.0;18.0;0.0;0.0"/></rect></clipPath><clipPath id="r1"><rect x="80" y="200" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="14.4s" repeatCount="indefinite" keyTimes="0.0000;0.2549;0.2597;0.2646;0.2694;0.2743;0.2792;0.2840;0.2889;0.2938;0.2986;0.3035;0.3083;0.3132;0.3181;0.3229;0.3278;0.3326;0.3375;0.3424;0.3472;0.4434;0.4458;0.4483;0.4507;0.4531;0.4556;0.4580;0.4604;0.4628;0.4653;0.4677;0.4701;0.4726;0.4750;0.4774;0.4799;0.4823;0.4847;0.4872;0.4896;1.0000" values="0.0;18.0;36.0;54.0;72.0;90.0;108.0;126.0;144.0;162.0;180.0;198.0;216.0;234.0;252.0;270.0;288.0;306.0;324.0;342.0;360.0;342.0;324.0;306.0;288.0;270.0;252.0;234.0;216.0;198.0;180.0;162.0;144.0;126.0;108.0;90.0;72.0;54.0;36.0;18.0;0.0;0.0"/></rect></clipPath><clipPath id="r2"><rect x="80" y="200" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="14.4s" repeatCount="indefinite" keyTimes="0.0000;0.5049;0.5097;0.5146;0.5194;0.5243;0.5292;0.5340;0.5389;0.5437;0.5486;0.5535;0.5583;0.5632;0.5681;0.5729;0.5778;0.7031;0.7056;0.7080;0.7104;0.7128;0.7153;0.7177;0.7201;0.7226;0.7250;0.7274;0.7299;0.7323;0.7347;0.7372;0.7396;1.0000" values="0.0;18.0;36.0;54.0;72.0;90.0;108.0;126.0;144.0;162.0;180.0;198.0;216.0;234.0;252.0;270.0;288.0;270.0;252.0;234.0;216.0;198.0;180.0;162.0;144.0;126.0;108.0;90.0;72.0;54.0;36.0;18.0;0.0;0.0"/></rect></clipPath><clipPath id="r3"><rect x="80" y="200" height="44" width="0"><animate attributeName="width" calcMode="discrete" dur="14.4s" repeatCount="indefinite" keyTimes="0.0000;0.7549;0.7597;0.7646;0.7694;0.7743;0.7792;0.7840;0.7889;0.7938;0.7986;0.8035;0.9653;0.9677;0.9701;0.9726;0.9750;0.9774;0.9799;0.9823;0.9847;0.9872;0.9896;1.0000" values="0.0;18.0;36.0;54.0;72.0;90.0;108.0;126.0;144.0;162.0;180.0;198.0;180.0;162.0;144.0;126.0;108.0;90.0;72.0;54.0;36.0;18.0;0.0;0.0"/></rect></clipPath>
+    <style>
+      .name { font: 800 76px Poppins, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -1.5px; }
+      .kicker { font: 600 15px Poppins, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 4px; fill: #a855f7; }
+      .lead { font: 400 30px 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; fill: #94a3b8; }
+      .role { font: 600 30px 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; fill: #ffffff; }
+      .meta { font: 500 15px Poppins, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .float { animation: float 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .float2 { animation: float 9s ease-in-out infinite reverse; transform-box: fill-box; transform-origin: center; }
+      .blink { animation: blink 1s steps(1) infinite; }
+      .fade { animation: fade 1.2s ease-out both; }
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @keyframes fade { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+      @media (prefers-reduced-motion: reduce) { .float, .float2, .blink, .fade { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="#050505"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <circle class="float" cx="960" cy="90" r="260" fill="url(#glowP)"/>
+    <circle class="float2" cx="1100" cy="300" r="200" fill="url(#glowK)"/>
+
+    <!-- code-bracket mark -->
+    <g transform="translate(880 95)"><g class="float" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="0" y="0" width="220" height="150" rx="16" fill="#0f0f17" stroke="#a855f7" stroke-opacity="0.35"/>
+      <circle cx="22" cy="20" r="5" fill="#f87171"/><circle cx="40" cy="20" r="5" fill="#fbbf24"/><circle cx="58" cy="20" r="5" fill="#34d399"/>
+      <path d="M86 62 L62 88 L86 114" stroke="#a855f7" stroke-width="7"/>
+      <path d="M134 62 L158 88 L134 114" stroke="#ec4899" stroke-width="7"/>
+      <path d="M118 56 L102 120" stroke="#ffffff" stroke-opacity="0.8" stroke-width="6"/>
+    </g></g>
+
+    <g class="fade">
+      <text x="80" y="92" class="kicker">✦ IT ENGINEERING STUDENT · RUPP</text>
+      <text x="76" y="170" class="name" fill="url(#name)">Yun Bunna</text>
+    </g>
+    <text x="80" y="232" clip-path="url(#r0)" class="role">Web Developer</text><text x="80" y="232" clip-path="url(#r1)" class="role">Full-Stack Developer</text><text x="80" y="232" clip-path="url(#r2)" class="role">Mobile Developer</text><text x="80" y="232" clip-path="url(#r3)" class="role">UI Designer</text>
+    <rect x="83" y="206" width="3" height="32" fill="#ec4899" class="blink"><animate attributeName="x" calcMode="discrete" dur="14.4s" repeatCount="indefinite" keyTimes="0.0000;0.0049;0.0097;0.0146;0.0194;0.0243;0.0292;0.0340;0.0389;0.0438;0.0486;0.0535;0.0583;0.0632;0.2104;0.2128;0.2153;0.2177;0.2201;0.2226;0.2250;0.2274;0.2299;0.2323;0.2347;0.2372;0.2396;0.2549;0.2597;0.2646;0.2694;0.2743;0.2792;0.2840;0.2889;0.2938;0.2986;0.3035;0.3083;0.3132;0.3181;0.3229;0.3278;0.3326;0.3375;0.3424;0.3472;0.4434;0.4458;0.4483;0.4507;0.4531;0.4556;0.4580;0.4604;0.4628;0.4653;0.4677;0.4701;0.4726;0.4750;0.4774;0.4799;0.4823;0.4847;0.4872;0.4896;0.5049;0.5097;0.5146;0.5194;0.5243;0.5292;0.5340;0.5389;0.5437;0.5486;0.5535;0.5583;0.5632;0.5681;0.5729;0.5778;0.7031;0.7056;0.7080;0.7104;0.7128;0.7153;0.7177;0.7201;0.7226;0.7250;0.7274;0.7299;0.7323;0.7347;0.7372;0.7396;0.7549;0.7597;0.7646;0.7694;0.7743;0.7792;0.7840;0.7889;0.7938;0.7986;0.8035;0.9653;0.9677;0.9701;0.9726;0.9750;0.9774;0.9799;0.9823;0.9847;0.9872;0.9896;1.0000" values="83.0;101.0;119.0;137.0;155.0;173.0;191.0;209.0;227.0;245.0;263.0;281.0;299.0;317.0;299.0;281.0;263.0;245.0;227.0;209.0;191.0;173.0;155.0;137.0;119.0;101.0;83.0;101.0;119.0;137.0;155.0;173.0;191.0;209.0;227.0;245.0;263.0;281.0;299.0;317.0;335.0;353.0;371.0;389.0;407.0;425.0;443.0;425.0;407.0;389.0;371.0;353.0;335.0;317.0;299.0;281.0;263.0;245.0;227.0;209.0;191.0;173.0;155.0;137.0;119.0;101.0;83.0;101.0;119.0;137.0;155.0;173.0;191.0;209.0;227.0;245.0;263.0;281.0;299.0;317.0;335.0;353.0;371.0;353.0;335.0;317.0;299.0;281.0;263.0;245.0;227.0;209.0;191.0;173.0;155.0;137.0;119.0;101.0;83.0;101.0;119.0;137.0;155.0;173.0;191.0;209.0;227.0;245.0;263.0;281.0;263.0;245.0;227.0;209.0;191.0;173.0;155.0;137.0;119.0;101.0;83.0;83.0"/></rect>
+    <text x="80" y="290" class="meta">📍 Phnom Penh, Cambodia   ·   React · Vue · Laravel · Node.js · Flutter</text>
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#a855f7" stroke-opacity="0.25"/>
+  </g>
+</svg>
