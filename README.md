@@ -25,17 +25,6 @@ dashboards and real-time systems. Currently studying Information Technology Engi
 
 <img src="./tech-stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, PHP, Dart, Python, Java, C, C++, React, Next.js, Vue, Vuetify, Tailwind CSS, Node.js, Express, NestJS, Laravel, Prisma, Flutter, React Native, Firebase, MySQL, PostgreSQL, Redis, Docker, Git, Figma and more" />
 
-### 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| **[Hand4Hope](https://hand4hope.vercel.app/)** | Volunteer platform to manage events, outreach campaigns and community engagement in real time | React · Tailwind · Laravel · MySQL |
-| **[DSH — Digital Sports & Health](https://dsh1.netlify.app/)** · [code](https://github.com/YUNBUNNA/DSH) | Sports club & health platform with training programs, nutrition guidance and coaching plans | HTML · CSS · JavaScript |
-| **[Choullan — Car Rental](https://choullan.netlify.app/)** · [code](https://github.com/YUNBUNNA/Chuollan-) | Car rental booking: browse by type & brand, pick dates, reserve instantly | HTML · CSS · JavaScript · Bootstrap |
-| **E-Learning App** | Mobile learning platform with courses, video lessons, quizzes, certificates, payments and admin panel | Flutter · Dart · Firebase |
-
-<sub>More on my <a href="https://yun-bunna-portfolio.vercel.app/">portfolio →</a></sub>
-
 ### 📊 GitHub
 
 <div align="center">
