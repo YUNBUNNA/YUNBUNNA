@@ -7,8 +7,8 @@
 <a href="https://yun-bunna-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-050A07?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/yun-bunna-abb961332/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://t.me/Yun_Bunna"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://www.facebook.com/share/1Kt8uQddqW/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="mailto:yunbunna123@gmail.com"><img src="https://img.shields.io/badge/Email-22C55E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=YUNBUNNA&color=22c55e&style=for-the-badge&label=Profile+views" alt="Profile views" />
 
 </div>
 
