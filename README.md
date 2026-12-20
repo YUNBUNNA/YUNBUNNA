@@ -23,15 +23,13 @@ dashboards and real-time systems. Currently studying Information Technology Engi
 
 ### 🧰 Tech Stack
 
-<img src="./tech-stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, PHP, Dart, Python, Java, C, C++, React, Next.js, Vue, Vuetify, Tailwind CSS, Node.js, Express, NestJS, Laravel, Prisma, Flutter, React Native, Firebase, MySQL, PostgreSQL, Redis, Docker, Git, Figma and more" />
+<div align="center">
+<img src="./tech-stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Vue, Vuetify, Pinia, Tailwind CSS, Bootstrap, Material UI, Sass, Vite, Node.js, Express, NestJS, PHP, Laravel, Prisma, Python, Java, C, C++, Dart, Flutter, Firebase, MySQL, PostgreSQL, Redis, Docker, Git, GitHub, Vercel, Netlify, Postman, Figma, Jest, Vitest, Claude, ChatGPT" />
+</div>
 
 ### 📊 GitHub
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YUNBUNNA&bg_color=050a07&color=cfe9d6&line=22c55e&point=a3e635&area=true&area_color=22c55e&hide_border=true&radius=12" width="100%" alt="YUNBUNNA's contribution graph" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=YUNBUNNA&background=050a07&border=22c55e30&ring=22c55e&fire=a3e635&currStreakLabel=22c55e&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&border_radius=12" alt="GitHub streak" />
 
