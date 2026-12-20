@@ -48,6 +48,6 @@ dashboards and real-time systems. Currently studying Information Technology Engi
 
 <br/><br/>
 
-<i>Clean code, real products — always learning. ✦</i>
+<i>Building things that just work — beautifully. ✦</i>
 
 </div>
