@@ -14,10 +14,10 @@
 
 ### 👋 About
 
-Full-Stack Developer & IT Engineering student based in **Phnom Penh, Cambodia**. I build clean
-web applications and mobile apps — from responsive, pixel-perfect UIs to REST APIs, admin
-dashboards and real-time systems. Currently studying Information Technology Engineering at the
-**Royal University of Phnom Penh (RUPP)** and open to internship opportunities.
+Full-Stack Developer based in **Phnom Penh, Cambodia**. I build modern web applications and
+mobile apps — from pixel-perfect UIs to production-ready APIs, business systems and real-time
+dashboards. I ship end to end with **React, Next.js, Vue, Laravel, NestJS and Flutter**, and
+use AI tools like **Claude** and **ChatGPT** to build faster and smarter.
 
 > Good software feels simple — all the hard work stays out of sight.
 
