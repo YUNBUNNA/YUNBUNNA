@@ -73,7 +73,7 @@
     </rect>
 
     <!-- location + tagline -->
-    <text x="60" y="224" font-family="'Ubuntu',Helvetica,Arial,sans-serif" font-size="14" fill="#7d7d7d"><tspan fill="#84cc16">◈</tspan>  Phnom Penh, Cambodia  <tspan fill="#3a3a3a">•</tspan>  IT Engineering @ RUPP  <tspan fill="#3a3a3a">•</tspan>  clean code, real products</text>
+    <text x="60" y="224" font-family="'Ubuntu',Helvetica,Arial,sans-serif" font-size="14" fill="#7d7d7d"><tspan fill="#84cc16">◈</tspan>  Phnom Penh, Cambodia  <tspan fill="#3a3a3a">•</tspan>  building things that just work, beautifully</text>
 
     <!-- tech marquee -->
     <g clip-path="url(#marquee)" mask="url(#fadeMask)">
