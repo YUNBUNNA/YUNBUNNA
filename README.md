@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Yun Bunna — Web Developer & IT Engineering Student" />
+<img src="./header.svg" width="100%" alt="Yun Bunna — Software Developer" />
 
 <br/><br/>
 
@@ -14,7 +14,7 @@
 
 ### 👋 About
 
-Full-Stack Developer based in **Phnom Penh, Cambodia**. I build modern web applications and
+Software Developer based in **Phnom Penh, Cambodia**. I build modern web applications and
 mobile apps — from pixel-perfect UIs to production-ready APIs, business systems and real-time
 dashboards. I ship end to end with **React, Next.js, Vue, Laravel, NestJS and Flutter**, and
 use AI tools like **Claude** and **ChatGPT** to build faster and smarter.
